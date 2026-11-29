@@ -378,7 +378,9 @@
     setupWaCompact();
   }
 
-  fetch('data.json')
+  // no-cache: o navegador sempre confere com o servidor se o data.json mudou
+  // (o GitHub Pages manda guardar por 10 min, o que escondia as atualizações)
+  fetch('data.json', { cache: 'no-cache' })
     .then(r => r.json())
     .then(d => { DATA = d; render(); requestAnimationFrame(() => document.body.classList.add('is-ready')); })
     .catch(err => {
