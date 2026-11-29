@@ -1006,28 +1006,28 @@
       ]
     },
     {
-      "id": "desfiles",
+      "id": "dih-morais",
       "category": "desfiles",
       "year": 2026,
       "title": {
-        "pt": "Desfiles",
-        "en": "Runway"
+        "pt": "Dih Morais",
+        "en": "Dih Morais"
       },
       "client": {
-        "pt": "",
-        "en": ""
+        "pt": "Dih Morais · Casa de Criadores",
+        "en": "Dih Morais · Casa de Criadores"
       },
       "type": {
         "pt": "Desfile",
         "en": "Runway"
       },
       "role": {
-        "pt": "",
-        "en": ""
+        "pt": "Produção de moda",
+        "en": "Fashion production"
       },
       "text": {
-        "pt": "",
-        "en": ""
+        "pt": "Desfile da marca Dih Morais na Casa de Criadores.",
+        "en": "Dih Morais runway show at Casa de Criadores."
       },
       "credits": [],
       "order": 8,
@@ -1041,8 +1041,8 @@
           1206
         ],
         "alt": {
-          "pt": "Desfile",
-          "en": "Runway show"
+          "pt": "Desfile Dih Morais na Casa de Criadores",
+          "en": "Dih Morais show at Casa de Criadores"
         }
       },
       "images": [
@@ -1056,8 +1056,8 @@
             1206
           ],
           "alt": {
-            "pt": "Desfile",
-            "en": "Runway show"
+            "pt": "Desfile Dih Morais na Casa de Criadores",
+            "en": "Dih Morais show at Casa de Criadores"
           }
         },
         {
@@ -1070,8 +1070,8 @@
             1206
           ],
           "alt": {
-            "pt": "Desfile",
-            "en": "Runway show"
+            "pt": "Desfile Dih Morais na Casa de Criadores",
+            "en": "Dih Morais show at Casa de Criadores"
           }
         },
         {
@@ -1084,8 +1084,8 @@
             1206
           ],
           "alt": {
-            "pt": "Desfile",
-            "en": "Runway show"
+            "pt": "Desfile Dih Morais na Casa de Criadores",
+            "en": "Dih Morais show at Casa de Criadores"
           }
         }
       ]
