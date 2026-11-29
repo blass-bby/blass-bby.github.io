@@ -1,0 +1,1094 @@
+{
+  "profile": {
+    "name": "Barbara Blass",
+    "brand": "Blass",
+    "role": {
+      "pt": "Produtora de moda",
+      "en": "Fashion producer"
+    },
+    "city": "São Paulo",
+    "headline": {
+      "pt": "Barbara Aquino é produtora de moda e stylist de São Paulo. Conheça seus trabalhos em desfiles, editoriais e projetos autorais, do camarim à passarela.",
+      "en": "Barbara Aquino is a fashion producer and stylist from São Paulo. Explore her work across runway shows, editorials and personal projects, from backstage to catwalk."
+    },
+    "bioShort": {
+      "pt": "Produtora de moda e stylist em São Paulo,\ncom foco em produção e styling.",
+      "en": "Fashion producer and stylist based in São Paulo,\nfocused on production and styling."
+    },
+    "bio": {
+      "pt": [
+        "Barbara Aquino é produtora de moda e stylist em São Paulo. Antes da moda, foram quatro anos nos palcos como bailarina, e essa bagagem das artes cênicas segue no jeito como ela pensa imagem, corpo e movimento.",
+        "Hoje atua em desfiles, editoriais e projetos autorais, assinando produções, stylings e direções criativas. Nos bastidores, é resolutiva, flexível e proativa: o tipo de pessoa que faz o dia funcionar."
+      ],
+      "en": [
+        "Barbara Aquino is a fashion producer and stylist based in São Paulo. Before fashion, she spent four years on stage as a dancer, and that background in the performing arts still shapes how she thinks about image, body and movement.",
+        "She now works on runway shows, editorials and personal projects, handling production, styling and creative direction. Backstage she is resourceful, flexible and proactive: the kind of person who makes the day run."
+      ]
+    },
+    "portrait": {
+      "src": "img/identidade/retrato_02",
+      "w": 1066,
+      "h": 1600,
+      "sizes": [
+        480,
+        960,
+        1066
+      ],
+      "alt": {
+        "pt": "Retrato de Barbara Blass",
+        "en": "Portrait of Barbara Blass"
+      }
+    },
+    "workedWith": [
+      "SPFW",
+      "N61",
+      "Mercado Livre",
+      "Sou de Algodão",
+      "Amir Slama",
+      "Normando",
+      "Ammi",
+      "Fabio Eloia",
+      "FAU FEST",
+      "NamBRe · Brasil Eco Fashion Week",
+      "Dih Morais · Casa de Criadores",
+      "Cartola Mag",
+      "Musical Piaf"
+    ],
+    "education": {
+      "pt": [
+        "Técnico em Produção de Moda · Senac (em curso)",
+        "Produção Cultural · Uniasselvi",
+        "Escola de Dança de São Paulo · Theatro Municipal"
+      ],
+      "en": [
+        "Fashion Production technical course · Senac (ongoing)",
+        "Cultural Production · Uniasselvi",
+        "São Paulo Dance School · Theatro Municipal"
+      ]
+    },
+    "dance": {
+      "pt": "Na dança: Cia Pé no Mundo, Cia Jovem de Dança de Jundiaí, Residência Balé da Cidade de São Paulo, Ayodele Balé e Núcleo Ajeum.",
+      "en": "In dance: Cia Pé no Mundo, Cia Jovem de Dança de Jundiaí, Balé da Cidade de São Paulo residency, Ayodele Balé and Núcleo Ajeum."
+    },
+    "contact": {
+      "whatsapp": "5511941716434",
+      "whatsappDisplay": "+55 11 94171-6434",
+      "whatsappMessage": {
+        "pt": "Oi, Barbara! Vi seu portfólio e queria conversar sobre um trabalho.",
+        "en": "Hi Barbara! I saw your portfolio and would like to talk about a job."
+      },
+      "email": "barbaraquinocontato@gmail.com",
+      "instagram": "https://www.instagram.com/blass_bby/",
+      "instagramHandle": "@blass_bby",
+      "emailSubject": {
+        "pt": "Contato pelo portfólio",
+        "en": "Contact via portfolio"
+      },
+      "emailBody": {
+        "pt": "Oi, Barbara! Vi seu portfólio e queria conversar sobre um trabalho.",
+        "en": "Hi Barbara! I saw your portfolio and would like to talk about a job."
+      }
+    }
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": {
+        "pt": "Todos",
+        "en": "All"
+      }
+    },
+    {
+      "id": "desfiles",
+      "label": {
+        "pt": "Desfiles",
+        "en": "Runway"
+      }
+    },
+    {
+      "id": "editorial",
+      "label": {
+        "pt": "Editorial",
+        "en": "Editorial"
+      }
+    },
+    {
+      "id": "autorais",
+      "label": {
+        "pt": "Autorais",
+        "en": "Personal"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "spfw",
+      "category": "desfiles",
+      "year": 2026,
+      "title": {
+        "pt": "SPFW",
+        "en": "SPFW"
+      },
+      "client": {
+        "pt": "São Paulo Fashion Week",
+        "en": "São Paulo Fashion Week"
+      },
+      "type": {
+        "pt": "Desfile",
+        "en": "Runway"
+      },
+      "role": {
+        "pt": "Monitoria de camarim",
+        "en": "Backstage dressing team"
+      },
+      "text": {
+        "pt": "Monitoria de camarim nos desfiles de N61, Mercado Livre, Sou de Algodão, Amir Slama, Normando e Ammi.",
+        "en": "Backstage dressing team for the N61, Mercado Livre, Sou de Algodão, Amir Slama, Normando and Ammi shows."
+      },
+      "credits": [],
+      "order": 1,
+      "cover": {
+        "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_01",
+        "w": 1206,
+        "h": 1501,
+        "sizes": [
+          480,
+          960,
+          1206
+        ],
+        "alt": {
+          "pt": "Look na passarela do SPFW",
+          "en": "Look on the SPFW runway"
+        }
+      },
+      "images": [
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_01",
+          "w": 1206,
+          "h": 1501,
+          "sizes": [
+            480,
+            960,
+            1206
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        },
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_02",
+          "w": 1181,
+          "h": 1502,
+          "sizes": [
+            480,
+            960,
+            1181
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        },
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_03",
+          "w": 1187,
+          "h": 1502,
+          "sizes": [
+            480,
+            960,
+            1187
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        },
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_04",
+          "w": 1206,
+          "h": 1606,
+          "sizes": [
+            480,
+            960,
+            1206
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        },
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_05",
+          "w": 1206,
+          "h": 1604,
+          "sizes": [
+            480,
+            960,
+            1206
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        },
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_06",
+          "w": 1206,
+          "h": 1599,
+          "sizes": [
+            480,
+            960,
+            1206
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        },
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_07",
+          "w": 1171,
+          "h": 1594,
+          "sizes": [
+            480,
+            960,
+            1171
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        },
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_08",
+          "w": 1179,
+          "h": 1493,
+          "sizes": [
+            480,
+            960,
+            1179
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        },
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_09",
+          "w": 1166,
+          "h": 1496,
+          "sizes": [
+            480,
+            960,
+            1166
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        },
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_10",
+          "w": 1206,
+          "h": 1592,
+          "sizes": [
+            480,
+            960,
+            1206
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        },
+        {
+          "src": "img/2026_spfw_monitoria-camarim/2026_spfw_monitoria-camarim_11",
+          "w": 1193,
+          "h": 1599,
+          "sizes": [
+            480,
+            960,
+            1193
+          ],
+          "alt": {
+            "pt": "Look na passarela do SPFW",
+            "en": "Look on the SPFW runway"
+          }
+        }
+      ]
+    },
+    {
+      "id": "corpo-atransviado",
+      "category": "desfiles",
+      "year": 2026,
+      "title": {
+        "pt": "Corpo Atransviado",
+        "en": "Corpo Atransviado"
+      },
+      "client": {
+        "pt": "Fabio Eloia · FAU FEST",
+        "en": "Fabio Eloia · FAU FEST"
+      },
+      "type": {
+        "pt": "Desfile",
+        "en": "Runway"
+      },
+      "role": {
+        "pt": "Assistente de styling",
+        "en": "Styling assistant"
+      },
+      "text": {
+        "pt": "Desfile da marca Fabio Eloia no FAU FEST. Passarela e bastidores.",
+        "en": "Fabio Eloia runway show at FAU FEST. Runway and backstage."
+      },
+      "credits": [
+        {
+          "label": {
+            "pt": "Fotos (passarela)",
+            "en": "Photos (runway)"
+          },
+          "value": "@vxldinei"
+        },
+        {
+          "label": {
+            "pt": "Fotos (bastidores)",
+            "en": "Photos (backstage)"
+          },
+          "value": "DOCORRE"
+        }
+      ],
+      "order": 2,
+      "cover": {
+        "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_01",
+        "w": 1667,
+        "h": 2500,
+        "sizes": [
+          480,
+          960,
+          1600
+        ],
+        "alt": {
+          "pt": "Desfile Corpo Atransviado, de Fabio Eloia",
+          "en": "Corpo Atransviado show by Fabio Eloia"
+        }
+      },
+      "images": [
+        {
+          "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_01",
+          "w": 1667,
+          "h": 2500,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Desfile Corpo Atransviado, de Fabio Eloia",
+            "en": "Corpo Atransviado show by Fabio Eloia"
+          }
+        },
+        {
+          "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_02",
+          "w": 1667,
+          "h": 2500,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Desfile Corpo Atransviado, de Fabio Eloia",
+            "en": "Corpo Atransviado show by Fabio Eloia"
+          }
+        },
+        {
+          "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_03",
+          "w": 1667,
+          "h": 2500,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Desfile Corpo Atransviado, de Fabio Eloia",
+            "en": "Corpo Atransviado show by Fabio Eloia"
+          }
+        },
+        {
+          "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_04",
+          "w": 1667,
+          "h": 2500,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Desfile Corpo Atransviado, de Fabio Eloia",
+            "en": "Corpo Atransviado show by Fabio Eloia"
+          }
+        },
+        {
+          "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_05",
+          "w": 4000,
+          "h": 6000,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Desfile Corpo Atransviado, de Fabio Eloia",
+            "en": "Corpo Atransviado show by Fabio Eloia"
+          }
+        },
+        {
+          "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_06",
+          "w": 2688,
+          "h": 4032,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Desfile Corpo Atransviado, de Fabio Eloia",
+            "en": "Corpo Atransviado show by Fabio Eloia"
+          }
+        },
+        {
+          "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_07",
+          "w": 2688,
+          "h": 4032,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Desfile Corpo Atransviado, de Fabio Eloia",
+            "en": "Corpo Atransviado show by Fabio Eloia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "top-rope",
+      "category": "editorial",
+      "year": 2026,
+      "title": {
+        "pt": "Top Rope",
+        "en": "Top Rope"
+      },
+      "client": {
+        "pt": "Cartola Mag",
+        "en": "Cartola Mag"
+      },
+      "type": {
+        "pt": "Editorial",
+        "en": "Editorial"
+      },
+      "role": {
+        "pt": "Produção executiva e direção de movimento",
+        "en": "Executive production and movement direction"
+      },
+      "text": {
+        "pt": "Editorial para a revista Cartola Mag, nas edições física e digital.",
+        "en": "Editorial for Cartola Mag, in print and digital."
+      },
+      "credits": [],
+      "order": 3,
+      "cover": {
+        "src": "img/2026_cartola-mag_editorial/2026_cartola-mag_editorial_01",
+        "w": 3380,
+        "h": 5066,
+        "sizes": [
+          480,
+          960,
+          1600
+        ],
+        "alt": {
+          "pt": "Editorial Top Rope em parede de escalada",
+          "en": "Top Rope editorial on a climbing wall"
+        }
+      },
+      "images": [
+        {
+          "src": "img/2026_cartola-mag_editorial/2026_cartola-mag_editorial_01",
+          "w": 3380,
+          "h": 5066,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Editorial Top Rope em parede de escalada",
+            "en": "Top Rope editorial on a climbing wall"
+          }
+        },
+        {
+          "src": "img/2026_cartola-mag_editorial/2026_cartola-mag_editorial_02",
+          "w": 3379,
+          "h": 5064,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Editorial Top Rope em parede de escalada",
+            "en": "Top Rope editorial on a climbing wall"
+          }
+        },
+        {
+          "src": "img/2026_cartola-mag_editorial/2026_cartola-mag_editorial_03",
+          "w": 3448,
+          "h": 5168,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Editorial Top Rope em parede de escalada",
+            "en": "Top Rope editorial on a climbing wall"
+          }
+        },
+        {
+          "src": "img/2026_cartola-mag_editorial/2026_cartola-mag_editorial_04",
+          "w": 3448,
+          "h": 5168,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Editorial Top Rope em parede de escalada",
+            "en": "Top Rope editorial on a climbing wall"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tigresa",
+      "category": "autorais",
+      "year": 2026,
+      "title": {
+        "pt": "Tigresa",
+        "en": "Tigresa"
+      },
+      "client": {
+        "pt": "Projeto autoral",
+        "en": "Personal project"
+      },
+      "type": {
+        "pt": "Autoral",
+        "en": "Personal"
+      },
+      "role": {
+        "pt": "Produção, styling e direção criativa",
+        "en": "Production, styling and creative direction"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "credits": [],
+      "order": 4,
+      "cover": {
+        "src": "img/2026_tigresa_autoral/2026_tigresa_autoral_01",
+        "w": 4160,
+        "h": 6240,
+        "sizes": [
+          480,
+          960,
+          1600
+        ],
+        "alt": {
+          "pt": "Ensaio Tigresa",
+          "en": "Tigresa shoot"
+        }
+      },
+      "images": [
+        {
+          "src": "img/2026_tigresa_autoral/2026_tigresa_autoral_01",
+          "w": 4160,
+          "h": 6240,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Ensaio Tigresa",
+            "en": "Tigresa shoot"
+          }
+        },
+        {
+          "src": "img/2026_tigresa_autoral/2026_tigresa_autoral_02",
+          "w": 4160,
+          "h": 6240,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Ensaio Tigresa",
+            "en": "Tigresa shoot"
+          }
+        },
+        {
+          "src": "img/2026_tigresa_autoral/2026_tigresa_autoral_03",
+          "w": 3903,
+          "h": 5854,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Ensaio Tigresa",
+            "en": "Tigresa shoot"
+          }
+        },
+        {
+          "src": "img/2026_tigresa_autoral/2026_tigresa_autoral_04",
+          "w": 4160,
+          "h": 6240,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Ensaio Tigresa",
+            "en": "Tigresa shoot"
+          }
+        }
+      ]
+    },
+    {
+      "id": "him",
+      "category": "autorais",
+      "year": 2026,
+      "title": {
+        "pt": "Him",
+        "en": "Him"
+      },
+      "client": {
+        "pt": "Projeto autoral",
+        "en": "Personal project"
+      },
+      "type": {
+        "pt": "Autoral",
+        "en": "Personal"
+      },
+      "role": {
+        "pt": "Produção de moda",
+        "en": "Fashion production"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "credits": [
+        {
+          "label": {
+            "pt": "Fotos",
+            "en": "Photos"
+          },
+          "value": "Richard Rosa"
+        }
+      ],
+      "order": 5,
+      "cover": {
+        "src": "img/2026_him_autoral/2026_him_autoral_01",
+        "w": 2000,
+        "h": 3000,
+        "sizes": [
+          480,
+          960,
+          1600
+        ],
+        "alt": {
+          "pt": "Ensaio Him, fundo rosa",
+          "en": "Him shoot, pink background"
+        }
+      },
+      "images": [
+        {
+          "src": "img/2026_him_autoral/2026_him_autoral_01",
+          "w": 2000,
+          "h": 3000,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Ensaio Him, fundo rosa",
+            "en": "Him shoot, pink background"
+          }
+        },
+        {
+          "src": "img/2026_him_autoral/2026_him_autoral_02",
+          "w": 3000,
+          "h": 2000,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Ensaio Him, fundo rosa",
+            "en": "Him shoot, pink background"
+          }
+        },
+        {
+          "src": "img/2026_him_autoral/2026_him_autoral_03",
+          "w": 1978,
+          "h": 2970,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Ensaio Him, fundo rosa",
+            "en": "Him shoot, pink background"
+          }
+        },
+        {
+          "src": "img/2026_him_autoral/2026_him_autoral_04",
+          "w": 1987,
+          "h": 2474,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Ensaio Him, fundo rosa",
+            "en": "Him shoot, pink background"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kgb-adela",
+      "category": "autorais",
+      "year": 2026,
+      "title": {
+        "pt": "KGB — Adela",
+        "en": "KGB — Adela"
+      },
+      "client": {
+        "pt": "Projeto autoral",
+        "en": "Personal project"
+      },
+      "type": {
+        "pt": "Capa e encarte de CD",
+        "en": "CD cover and booklet"
+      },
+      "role": {
+        "pt": "Produção de moda",
+        "en": "Fashion production"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "credits": [],
+      "order": 6,
+      "cover": {
+        "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_01",
+        "w": 1439,
+        "h": 1439,
+        "sizes": [
+          480,
+          960,
+          1439
+        ],
+        "alt": {
+          "pt": "Capa e encarte KGB — Adela",
+          "en": "KGB — Adela cover and booklet"
+        }
+      },
+      "images": [
+        {
+          "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_01",
+          "w": 1439,
+          "h": 1439,
+          "sizes": [
+            480,
+            960,
+            1439
+          ],
+          "alt": {
+            "pt": "Capa e encarte KGB — Adela",
+            "en": "KGB — Adela cover and booklet"
+          }
+        },
+        {
+          "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_02",
+          "w": 1153,
+          "h": 1364,
+          "sizes": [
+            480,
+            960,
+            1153
+          ],
+          "alt": {
+            "pt": "Capa e encarte KGB — Adela",
+            "en": "KGB — Adela cover and booklet"
+          }
+        },
+        {
+          "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_03",
+          "w": 1024,
+          "h": 1536,
+          "sizes": [
+            480,
+            960,
+            1024
+          ],
+          "alt": {
+            "pt": "Capa e encarte KGB — Adela",
+            "en": "KGB — Adela cover and booklet"
+          }
+        },
+        {
+          "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_04",
+          "w": 1781,
+          "h": 1781,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Capa e encarte KGB — Adela",
+            "en": "KGB — Adela cover and booklet"
+          }
+        },
+        {
+          "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_05",
+          "w": 1426,
+          "h": 1427,
+          "sizes": [
+            480,
+            960,
+            1426
+          ],
+          "alt": {
+            "pt": "Capa e encarte KGB — Adela",
+            "en": "KGB — Adela cover and booklet"
+          }
+        },
+        {
+          "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_06",
+          "w": 2000,
+          "h": 1400,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Capa e encarte KGB — Adela",
+            "en": "KGB — Adela cover and booklet"
+          }
+        },
+        {
+          "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_07",
+          "w": 2000,
+          "h": 1200,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Capa e encarte KGB — Adela",
+            "en": "KGB — Adela cover and booklet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unusual-noctorn",
+      "category": "autorais",
+      "year": 2026,
+      "title": {
+        "pt": "The Unusual Noctorn",
+        "en": "The Unusual Noctorn"
+      },
+      "client": {
+        "pt": "Projeto autoral",
+        "en": "Personal project"
+      },
+      "type": {
+        "pt": "Autoral",
+        "en": "Personal"
+      },
+      "role": {
+        "pt": "Produção de moda",
+        "en": "Fashion production"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "credits": [],
+      "order": 7,
+      "cover": {
+        "src": "img/2026_unusual-noctorn_autoral/2026_unusual-noctorn_autoral_01",
+        "w": 1365,
+        "h": 2048,
+        "sizes": [
+          480,
+          960,
+          1365
+        ],
+        "alt": {
+          "pt": "Ensaio The Unusual Noctorn, com manequins",
+          "en": "The Unusual Noctorn shoot, with mannequins"
+        }
+      },
+      "images": [
+        {
+          "src": "img/2026_unusual-noctorn_autoral/2026_unusual-noctorn_autoral_01",
+          "w": 1365,
+          "h": 2048,
+          "sizes": [
+            480,
+            960,
+            1365
+          ],
+          "alt": {
+            "pt": "Ensaio The Unusual Noctorn, com manequins",
+            "en": "The Unusual Noctorn shoot, with mannequins"
+          }
+        },
+        {
+          "src": "img/2026_unusual-noctorn_autoral/2026_unusual-noctorn_autoral_02",
+          "w": 1365,
+          "h": 2048,
+          "sizes": [
+            480,
+            960,
+            1365
+          ],
+          "alt": {
+            "pt": "Ensaio The Unusual Noctorn, com manequins",
+            "en": "The Unusual Noctorn shoot, with mannequins"
+          }
+        },
+        {
+          "src": "img/2026_unusual-noctorn_autoral/2026_unusual-noctorn_autoral_03",
+          "w": 1365,
+          "h": 2048,
+          "sizes": [
+            480,
+            960,
+            1365
+          ],
+          "alt": {
+            "pt": "Ensaio The Unusual Noctorn, com manequins",
+            "en": "The Unusual Noctorn shoot, with mannequins"
+          }
+        }
+      ]
+    },
+    {
+      "id": "desfiles",
+      "category": "desfiles",
+      "year": 2026,
+      "title": {
+        "pt": "Desfiles",
+        "en": "Runway"
+      },
+      "client": {
+        "pt": "",
+        "en": ""
+      },
+      "type": {
+        "pt": "Desfile",
+        "en": "Runway"
+      },
+      "role": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "credits": [],
+      "order": 8,
+      "cover": {
+        "src": "img/2026_desfiles-gerais_desfile/2026_desfiles-gerais_desfile_01",
+        "w": 1206,
+        "h": 1614,
+        "sizes": [
+          480,
+          960,
+          1206
+        ],
+        "alt": {
+          "pt": "Desfile",
+          "en": "Runway show"
+        }
+      },
+      "images": [
+        {
+          "src": "img/2026_desfiles-gerais_desfile/2026_desfiles-gerais_desfile_01",
+          "w": 1206,
+          "h": 1614,
+          "sizes": [
+            480,
+            960,
+            1206
+          ],
+          "alt": {
+            "pt": "Desfile",
+            "en": "Runway show"
+          }
+        },
+        {
+          "src": "img/2026_desfiles-gerais_desfile/2026_desfiles-gerais_desfile_02",
+          "w": 1206,
+          "h": 1617,
+          "sizes": [
+            480,
+            960,
+            1206
+          ],
+          "alt": {
+            "pt": "Desfile",
+            "en": "Runway show"
+          }
+        },
+        {
+          "src": "img/2026_desfiles-gerais_desfile/2026_desfiles-gerais_desfile_03",
+          "w": 1206,
+          "h": 804,
+          "sizes": [
+            480,
+            960,
+            1206
+          ],
+          "alt": {
+            "pt": "Desfile",
+            "en": "Runway show"
+          }
+        }
+      ]
+    }
+  ]
+}
