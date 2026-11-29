@@ -160,7 +160,7 @@
         <div class="brands-marquee reveal" aria-hidden="true">
           <div class="brands-track">${(() => {
             const row = p.workedWith.map(b => `<span class="brand-name">${esc(b)}</span><span class="brand-sep">✶</span>`).join('');
-            return row + row;
+            return row + row.replace(/class="brand-/g, 'class="dup brand-');
           })()}</div>
         </div>
       </section>`;

@@ -247,7 +247,7 @@ main { padding-top: var(--header-h); min-height: 100vh; }
 .brand-sep { color: var(--accent-text); font-size: clamp(11px, 1.1vw, 15px); }
 @media (prefers-reduced-motion: reduce) {
   .brands-track { flex-wrap: wrap; width: auto; padding: 0 var(--pad); }
-  .brands-track > :nth-child(n + 27) { display: none; }
+  .brands-track .dup { display: none; }
 }
 
 /* ---------- page title ---------- */

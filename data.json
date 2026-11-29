@@ -41,7 +41,6 @@
     },
     "workedWith": [
       "SPFW",
-      "N61",
       "Mercado Livre",
       "Sou de Algodão",
       "Amir Slama",
@@ -51,8 +50,7 @@
       "FAU FEST",
       "NamBRe · Brasil Eco Fashion Week",
       "Dih Morais · Casa de Criadores",
-      "Cartola Mag",
-      "Musical Piaf"
+      "Cartola Mag"
     ],
     "education": {
       "pt": [
@@ -1026,8 +1024,8 @@
         "en": "Fashion production"
       },
       "text": {
-        "pt": "Desfile da marca Dih Morais na Casa de Criadores.",
-        "en": "Dih Morais runway show at Casa de Criadores."
+        "pt": "Desfile da marca Dih Morais na Casa de Criadores. O trabalho saiu na revista Cartola Mag.",
+        "en": "Dih Morais runway show at Casa de Criadores, featured in Cartola Mag."
       },
       "credits": [],
       "order": 8,
