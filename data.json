@@ -351,7 +351,7 @@
       ],
       "order": 2,
       "cover": {
-        "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_01",
+        "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_03",
         "w": 1667,
         "h": 2500,
         "sizes": [
@@ -492,9 +492,9 @@
       "credits": [],
       "order": 3,
       "cover": {
-        "src": "img/2026_cartola-mag_editorial/2026_cartola-mag_editorial_01",
-        "w": 3380,
-        "h": 5066,
+        "src": "img/2026_cartola-mag_editorial/2026_cartola-mag_editorial_03",
+        "w": 3448,
+        "h": 5168,
         "sizes": [
           480,
           960,
@@ -706,9 +706,9 @@
       ],
       "order": 5,
       "cover": {
-        "src": "img/2026_him_autoral/2026_him_autoral_01",
-        "w": 2000,
-        "h": 3000,
+        "src": "img/2026_him_autoral/2026_him_autoral_03",
+        "w": 1978,
+        "h": 2970,
         "sizes": [
           480,
           960,
@@ -813,13 +813,13 @@
       ],
       "order": 6,
       "cover": {
-        "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_01",
-        "w": 1439,
-        "h": 1439,
+        "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_06",
+        "w": 2000,
+        "h": 1400,
         "sizes": [
           480,
           960,
-          1439
+          1600
         ],
         "alt": {
           "pt": "Capa e encarte KGB — Adela",
@@ -965,7 +965,7 @@
       ],
       "order": 7,
       "cover": {
-        "src": "img/2026_unusual-noctorn_autoral/2026_unusual-noctorn_autoral_01",
+        "src": "img/2026_unusual-noctorn_autoral/2026_unusual-noctorn_autoral_03",
         "w": 1365,
         "h": 2048,
         "sizes": [
