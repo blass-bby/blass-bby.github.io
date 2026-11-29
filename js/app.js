@@ -216,7 +216,7 @@
           <dl class="reveal">${dl(t('client'), L(pr.client))}${dl(t('role'), L(pr.role))}</dl>
           <div class="project-text reveal">
             ${text ? `<p>${esc(text)}</p>` : ''}
-            ${pr.credits.length ? `<div class="credits">${pr.credits.map(c => `<div><span>${esc(L(c.label))}</span><span>${esc(c.value)}</span></div>`).join('')}</div>` : ''}
+            ${pr.credits.length ? `<div class="credits">${pr.credits.map(c => `<div><span>${esc(L(c.label))}</span><span>${esc(L(c.value))}</span></div>`).join('')}</div>` : ''}
           </div>
         </header>
         <div class="gallery">

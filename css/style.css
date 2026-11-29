@@ -295,6 +295,7 @@ main { padding-top: var(--header-h); min-height: 100vh; }
 .project-head dd { margin: 0; }
 .project-text p { margin: 0 0 1em; max-width: 52ch; }
 .credits { margin-top: 18px; color: var(--muted); }
+.credits span + span { text-transform: none; letter-spacing: .01em; color: var(--fg); } /* @ do Instagram como é escrito */
 .credits div { display: flex; gap: 8px; }
 @media (max-width: 900px) {
   .project-head { grid-template-columns: 1fr 1fr; }

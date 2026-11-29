@@ -343,17 +343,10 @@
       "credits": [
         {
           "label": {
-            "pt": "Fotos (passarela)",
-            "en": "Photos (runway)"
+            "pt": "Fotos",
+            "en": "Photos"
           },
-          "value": "@vxldinei"
-        },
-        {
-          "label": {
-            "pt": "Fotos (bastidores)",
-            "en": "Photos (backstage)"
-          },
-          "value": "DOCORRE"
+          "value": "@aleschneider"
         }
       ],
       "order": 2,
@@ -595,7 +588,15 @@
         "pt": "",
         "en": ""
       },
-      "credits": [],
+      "credits": [
+        {
+          "label": {
+            "pt": "Fotos",
+            "en": "Photos"
+          },
+          "value": "@negrotti_"
+        }
+      ],
       "order": 4,
       "cover": {
         "src": "img/2026_tigresa_autoral/2026_tigresa_autoral_01",
@@ -687,8 +688,8 @@
         "en": "Personal"
       },
       "role": {
-        "pt": "Produção de moda",
-        "en": "Fashion production"
+        "pt": "Produção e direção criativa",
+        "en": "Production and creative direction"
       },
       "text": {
         "pt": "",
@@ -700,7 +701,7 @@
             "pt": "Fotos",
             "en": "Photos"
           },
-          "value": "Richard Rosa"
+          "value": "@thiagoborazanian"
         }
       ],
       "order": 5,
@@ -801,7 +802,15 @@
         "pt": "",
         "en": ""
       },
-      "credits": [],
+      "credits": [
+        {
+          "label": {
+            "pt": "Fotos",
+            "en": "Photos"
+          },
+          "value": "@thiagoborazanian"
+        }
+      ],
       "order": 6,
       "cover": {
         "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_01",
@@ -942,7 +951,18 @@
         "pt": "",
         "en": ""
       },
-      "credits": [],
+      "credits": [
+        {
+          "label": {
+            "pt": "Fotos",
+            "en": "Photos"
+          },
+          "value": {
+            "pt": "@feitoemparra e @joaopedr_08",
+            "en": "@feitoemparra and @joaopedr_08"
+          }
+        }
+      ],
       "order": 7,
       "cover": {
         "src": "img/2026_unusual-noctorn_autoral/2026_unusual-noctorn_autoral_01",
@@ -1024,8 +1044,8 @@
         "en": "Fashion production"
       },
       "text": {
-        "pt": "Desfile da marca Dih Morais na Casa de Criadores. O trabalho saiu na revista Cartola Mag.",
-        "en": "Dih Morais runway show at Casa de Criadores, featured in Cartola Mag."
+        "pt": "Desfile da marca Dih Morais na Casa de Criadores. As fotos saíram na revista Size.",
+        "en": "Dih Morais runway show at Casa de Criadores. The photos were published in Size magazine."
       },
       "credits": [],
       "order": 8,
