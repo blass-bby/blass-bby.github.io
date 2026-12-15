@@ -228,6 +228,9 @@
           <a class="next" href="projeto.html?id=${next.id}"><small>${t('next')}</small><span class="big">${esc(L(next.title))}</span></a>
         </nav>
       </article>`;
+    // número ímpar de fotos verticais: a última ficaria sozinha com um buraco ao lado; centraliza
+    const tall = [...main.querySelectorAll('.gallery figure:not(.is-wide)')];
+    if (tall.length % 2 === 1) tall[tall.length - 1].classList.add('is-solo');
     setupLightbox(main, pr.images);
   }
 

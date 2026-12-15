@@ -317,6 +317,141 @@
       ]
     },
     {
+      "id": "nambre",
+      "category": "desfiles",
+      "year": 2026,
+      "title": {
+        "pt": "NamBRe",
+        "en": "NamBRe"
+      },
+      "client": {
+        "pt": "NamBRe · Brasil Eco Fashion Week",
+        "en": "NamBRe · Brasil Eco Fashion Week"
+      },
+      "type": {
+        "pt": "Desfile",
+        "en": "Runway"
+      },
+      "role": {
+        "pt": "Assistente de styling",
+        "en": "Styling assistant"
+      },
+      "text": {
+        "pt": "Desfile da NamBRe na Brasil Eco Fashion Week. Passarela e bastidores.",
+        "en": "NamBRe runway show at Brasil Eco Fashion Week. Runway and backstage."
+      },
+      "credits": [
+        {
+          "label": {
+            "pt": "Fotos",
+            "en": "Photos"
+          },
+          "value": "@thiagoborazanian"
+        }
+      ],
+      "cover": {
+        "src": "img/2026_nambre_desfile/2026_nambre_desfile_01",
+        "w": 1334,
+        "h": 2000,
+        "sizes": [
+          480,
+          960,
+          1334
+        ],
+        "alt": {
+          "pt": "Desfile NamBRe na Brasil Eco Fashion Week",
+          "en": "NamBRe show at Brasil Eco Fashion Week"
+        }
+      },
+      "images": [
+        {
+          "src": "img/2026_nambre_desfile/2026_nambre_desfile_01",
+          "w": 1334,
+          "h": 2000,
+          "sizes": [
+            480,
+            960,
+            1334
+          ],
+          "alt": {
+            "pt": "Desfile NamBRe na Brasil Eco Fashion Week",
+            "en": "NamBRe show at Brasil Eco Fashion Week"
+          }
+        },
+        {
+          "src": "img/2026_nambre_desfile/2026_nambre_desfile_02",
+          "w": 1334,
+          "h": 2000,
+          "sizes": [
+            480,
+            960,
+            1334
+          ],
+          "alt": {
+            "pt": "Desfile NamBRe na Brasil Eco Fashion Week",
+            "en": "NamBRe show at Brasil Eco Fashion Week"
+          }
+        },
+        {
+          "src": "img/2026_nambre_desfile/2026_nambre_desfile_03",
+          "w": 1334,
+          "h": 2000,
+          "sizes": [
+            480,
+            960,
+            1334
+          ],
+          "alt": {
+            "pt": "Desfile NamBRe na Brasil Eco Fashion Week",
+            "en": "NamBRe show at Brasil Eco Fashion Week"
+          }
+        },
+        {
+          "src": "img/2026_nambre_desfile/2026_nambre_desfile_04",
+          "w": 2667,
+          "h": 4000,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Bastidores do desfile NamBRe",
+            "en": "NamBRe show backstage"
+          }
+        },
+        {
+          "src": "img/2026_nambre_desfile/2026_nambre_desfile_05",
+          "w": 2667,
+          "h": 4000,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Bastidores do desfile NamBRe",
+            "en": "NamBRe show backstage"
+          }
+        },
+        {
+          "src": "img/2026_nambre_desfile/2026_nambre_desfile_06",
+          "w": 4000,
+          "h": 2667,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Bastidores do desfile NamBRe",
+            "en": "NamBRe show backstage"
+          }
+        }
+      ],
+      "order": 2
+    },
+    {
       "id": "corpo-atransviado",
       "category": "desfiles",
       "year": 2026,
@@ -349,7 +484,7 @@
           "value": "@aleschneider"
         }
       ],
-      "order": 2,
+      "order": 3,
       "cover": {
         "src": "img/2026_fabio-eloia_desfile/2026_fabio-eloia_desfile_03",
         "w": 1667,
@@ -490,7 +625,7 @@
         "en": "Editorial for Cartola Mag, in print and digital."
       },
       "credits": [],
-      "order": 3,
+      "order": 4,
       "cover": {
         "src": "img/2026_cartola-mag_editorial/2026_cartola-mag_editorial_03",
         "w": 3448,
@@ -597,7 +732,7 @@
           "value": "@negrotti_"
         }
       ],
-      "order": 4,
+      "order": 5,
       "cover": {
         "src": "img/2026_tigresa_autoral/2026_tigresa_autoral_01",
         "w": 4160,
@@ -668,6 +803,20 @@
             "pt": "Ensaio Tigresa",
             "en": "Tigresa shoot"
           }
+        },
+        {
+          "src": "img/2026_tigresa_autoral/2026_tigresa_autoral_05",
+          "w": 4160,
+          "h": 6240,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Bastidores do ensaio Tigresa",
+            "en": "Tigresa shoot backstage"
+          }
         }
       ]
     },
@@ -704,7 +853,7 @@
           "value": "@thiagoborazanian"
         }
       ],
-      "order": 5,
+      "order": 6,
       "cover": {
         "src": "img/2026_him_autoral/2026_him_autoral_03",
         "w": 1978,
@@ -811,7 +960,7 @@
           "value": "@thiagoborazanian"
         }
       ],
-      "order": 6,
+      "order": 7,
       "cover": {
         "src": "img/2026_kgb-adela_autoral/2026_kgb-adela_autoral_06",
         "w": 2000,
@@ -963,7 +1112,7 @@
           }
         }
       ],
-      "order": 7,
+      "order": 8,
       "cover": {
         "src": "img/2026_unusual-noctorn_autoral/2026_unusual-noctorn_autoral_03",
         "w": 1365,
@@ -1044,11 +1193,11 @@
         "en": "Fashion production"
       },
       "text": {
-        "pt": "Desfile da marca Dih Morais na Casa de Criadores. As fotos saíram na revista Size.",
-        "en": "Dih Morais runway show at Casa de Criadores. The photos were published in Size magazine."
+        "pt": "Desfile da marca Dih Morais na Casa de Criadores. Passarela e bastidores. As fotos saíram na revista Size.",
+        "en": "Dih Morais runway show at Casa de Criadores. Runway and backstage. The photos were published in Size magazine."
       },
       "credits": [],
-      "order": 8,
+      "order": 9,
       "cover": {
         "src": "img/2026_desfiles-gerais_desfile/2026_desfiles-gerais_desfile_01",
         "w": 1206,
@@ -1104,6 +1253,34 @@
           "alt": {
             "pt": "Desfile Dih Morais na Casa de Criadores",
             "en": "Dih Morais show at Casa de Criadores"
+          }
+        },
+        {
+          "src": "img/2026_desfiles-gerais_desfile/2026_desfiles-gerais_desfile_04",
+          "w": 2480,
+          "h": 3720,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Bastidores do desfile Dih Morais",
+            "en": "Dih Morais show backstage"
+          }
+        },
+        {
+          "src": "img/2026_desfiles-gerais_desfile/2026_desfiles-gerais_desfile_05",
+          "w": 2480,
+          "h": 3720,
+          "sizes": [
+            480,
+            960,
+            1600
+          ],
+          "alt": {
+            "pt": "Bastidores do desfile Dih Morais",
+            "en": "Dih Morais show backstage"
           }
         }
       ]
