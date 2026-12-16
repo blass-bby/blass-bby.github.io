@@ -803,20 +803,6 @@
             "pt": "Ensaio Tigresa",
             "en": "Tigresa shoot"
           }
-        },
-        {
-          "src": "img/2026_tigresa_autoral/2026_tigresa_autoral_05",
-          "w": 4160,
-          "h": 6240,
-          "sizes": [
-            480,
-            960,
-            1600
-          ],
-          "alt": {
-            "pt": "Bastidores do ensaio Tigresa",
-            "en": "Tigresa shoot backstage"
-          }
         }
       ]
     },
